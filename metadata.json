@@ -1,0 +1,7 @@
+{
+  "name": "Mederba Room Manager",
+  "description": "نظام إدارة غرف محطة مدربة لمتابعة حالة الغرف، الجرد، وتقييم أداء العمال باستخدام الذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
